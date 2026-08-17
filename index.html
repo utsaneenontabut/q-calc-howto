@@ -4,27 +4,117 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#0a0f1a">
-<title>How to use Q-Calc:The AQL Standard </title>
+
+<title>How to use Q-Calc: The AQL Standard</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;background:#0a0f1a;color:#fff;font-family:Arial,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
-.card{width:min(900px,100%);background:#151b27;border:1px solid #394354;border-radius:22px;padding:24px;box-shadow:0 20px 60px #0008}
-h1{margin:0 0 8px;font-size:clamp(24px,5vw,38px)}
-p{color:#b9c2d0;margin:0 0 20px}
-video{width:100%;border-radius:14px;background:#000;display:block}
-.footer{margin-top:16px;text-align:center;color:#8994a5;font-size:13px}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #0a0f1a;
+  color: white;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 22px 12px;
+}
+
+.card {
+  width: min(760px, 100%);
+  background: #151b27;
+  border: 1px solid #394354;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+}
+
+p {
+  color: #b9c2d0;
+  margin: 0 0 14px;
+  font-size: 13px;
+}
+
+/* คอม: จำกัดขนาดวิดีโอ */
+.video-wrap {
+  width: 600px;
+  max-width: 92%;
+  margin: 0 auto;
+}
+
+video {
+  width: 100%;
+  max-height: 55vh;
+  border-radius: 10px;
+  background: #000;
+  display: block;
+}
+
+/* มือถือ */
+@media (max-width: 600px) {
+
+  .card {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .video-wrap {
+    width: 92%;
+    max-width: 92%;
+  }
+
+  video {
+    max-height: 55vh;
+  }
+}
+
+.footer {
+  margin-top: 12px;
+  text-align: center;
+  color: #8994a5;
+  font-size: 11px;
+}
 </style>
+
 </head>
+
 <body>
+
 <main class="card">
-<h1>How to use Q-Calc:The AQL Standard</h1>
-<p>คู่มือการใช้งาน Q-Calc:The AQL Standard</p>
+
+<h1>How to use Q-Calc: The AQL Standard</h1>
+
+<p>คู่มือการใช้งาน Q-Calc: The AQL Standard</p>
+
+<div class="video-wrap">
+
 <video controls playsinline preload="metadata">
+
 <source src="q-calc-app.mov" type="video/quicktime">
+
 <source src="q-calc-app.mov">
+
 เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
+
 </video>
-<div class="footer">Q-Calc:The AQL Standard</div>
+
+</div>
+
+<div class="footer">
+Q-Calc: The AQL Standard
+</div>
+
 </main>
+
 </body>
 </html>
